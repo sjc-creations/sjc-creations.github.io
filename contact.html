@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | SJC Creations</title>
+<meta name="claude:search" content="Contact page for SJC Creations with a single inquiry form covering website consulting, custom banners and window painting. Part of the SJC Creations small business website, built with forest green, slate and mustard color blocks, Montserrat headings and Lora body text.">
+<meta name="description" content="One form for website and content consulting, custom banners and window painting.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-dark.png" alt="SJC Creations home"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About &amp; Work</a></li>
+      <li><a href="banners-windows.html">Banners &amp; Windows</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="band forest">
+  <div class="wrap split">
+    <div>
+      <h1>Let's talk.</h1>
+      <p>One form for everything: websites, online learning, banners and windows. Share a little about what you need.</p>
+      <p>Prefer email? <a href="mailto:info@sjccreations.com">info@sjccreations.com</a></p>
+    </div>
+    <form id="contact" class="card" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="topic">What are you interested in?</label>
+      <select id="topic" name="topic" required>
+        <option value="consulting">Website, content or online learning</option>
+        <option value="banner">Custom banner</option>
+        <option value="window">Window painting</option>
+        <option value="other">Other</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn mustard" type="submit">Send</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+<script>
+{const f=document.getElementById('contact'),st=document.getElementById('status'),sel=document.getElementById('topic');
+const t=new URLSearchParams(location.search).get('topic');if(t&&[...sel.options].some(o=>o.value===t))sel.value=t;
+f.addEventListener('submit',async e=>{e.preventDefault();
+ if(f.action.includes('YOUR_FORM_ID')){st.textContent='This form is not connected yet. Once Formspree is set up, messages will go to info@sjccreations.com.';return}
+ st.textContent='Sending...';
+ try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+  if(r.ok){f.reset();st.textContent='Thanks! Your message was sent.'}else st.textContent='Something went wrong. Please email info@sjccreations.com.'}
+ catch{st.textContent='Something went wrong. Please email info@sjccreations.com.'}});}
+</script>
+
+
+
+
+
+
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <img src="assets/logo-light.png" alt="SJC Creations">
+    <ul>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About &amp; Work</a></li>
+      <li><a href="banners-windows.html">Banners &amp; Windows</a></li>
+    </ul>
+    <ul>
+      <li>Willamette Valley, Oregon</li>
+      <li><a href="mailto:info@sjccreations.com">info@sjccreations.com</a></li>
+      <li><a href="https://www.instagram.com/s.j.c.creations/">Instagram @s.j.c.creations</a></li>
+    </ul>
+    <small>&copy; 2026 SJC Creations</small>
+  </div>
+</footer>
+<script>
+{const b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});}
+</script>
+</body>
+</html>

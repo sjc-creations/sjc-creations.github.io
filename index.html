@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SJC Creations | Website content, online learning and project management</title>
+<meta name="claude:search" content="Home page design sample for SJC Creations, a small consulting business offering website content management, online learning design and project management, plus hand-painted celebration banners and window painting. Large forest green, slate and mustard color blocks with short headlines, three call-to-action tiles and a banner price list. A small business website homepage mockup.">
+<meta name="description" content="SJC Creations helps nonprofits and small businesses manage website content, keep their sites running smoothly, and build online learning tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo-dark.png" alt="SJC Creations home"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About &amp; Work</a></li>
+      <li><a href="banners-windows.html">Banners &amp; Windows</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero forest">
+    <div class="hero-txt">
+      <h1>Website Content. Online Learning. Project Management.</h1>
+      <p>Helping nonprofits and small businesses keep their websites current and build online learning their teams will actually use, without adding to anyone's workload.</p>
+      <div class="btns">
+        <a class="btn mustard" href="services.html">Services</a>
+        <a class="btn ghost" href="about.html#work">View the work</a>
+      </div>
+    </div>
+    <!-- Placeholder art: swap assets/hero-art.jpg for Shelby's own painting -->
+    <div class="hero-art" role="img" aria-label="Abstract watercolor stripes in green, slate and mustard"></div>
+  </section>
+
+  <nav class="paths" aria-label="Services">
+    <a class="path p1" href="services.html#content">
+      <span class="num">Featured</span>
+      <h3>Content Management &amp; Website Maintenance</h3>
+      <span class="go">Keep your site current &rarr;</span>
+    </a>
+    <a class="path p2" href="services.html#learning">
+      <span class="num">Training</span>
+      <h3>Online Learning &amp; Instructional Design</h3>
+      <span class="go">Build a course &rarr;</span>
+    </a>
+    <a class="path p3" href="services.html#projects">
+      <span class="num">Delivery</span>
+      <h3>Project Management</h3>
+      <span class="go">Get it on track &rarr;</span>
+    </a>
+  </nav>
+
+  <section class="band">
+    <div class="wrap split">
+      <div>
+        <h2>Your website, kept current.</h2>
+        <p>Outdated pages, broken links and a backlog of updates cost trust. Regular content updates, fixes and monthly check-ins keep your site accurate, so your team can focus on its mission.</p>
+        <a class="btn" href="contact.html?topic=consulting">Start a project</a>
+      </div>
+      <div class="work">
+        <article><span class="yrs">10 years</span><h3>National Center on Deaf-Blindness</h3><p>Lead content manager and online learning platform manager.</p></article>
+        <article><span class="yrs">2.5 years</span><h3>Kingdom Business Catalysts</h3><p>A learning management system and client platform, built from the ground up.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band slate">
+    <div class="wrap center">
+      <h2>Let's talk about your project.</h2>
+      <p>One short form, and a reply about where to start.</p>
+      <a class="btn mustard" href="contact.html?topic=consulting">Contact</a>
+    </div>
+  </section>
+
+  <section class="band light" id="art">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Also from SJC Creations</p>
+        <h2>Hand-painted banners &amp; windows.</h2>
+        <p>Custom banners and windows for graduations, showers, weddings and birthdays.</p>
+        <div class="btns" style="margin-top:20px"><a class="btn" href="banners-windows.html">See banners &amp; windows</a></div>
+      </div>
+      <div class="art-collage">
+        <img class="big" src="assets/art/banner-wildly-loved.jpg" alt="Hand-painted Wildly Loved banner with pastel flowers on kraft paper">
+        <img src="assets/art/window-winter-village.jpg" alt="White winter village painted on a window">
+        <img src="assets/art/window-strawberries.jpg" alt="Strawberries and blossoms painted on a window">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <img src="assets/logo-light.png" alt="SJC Creations">
+    <ul>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About &amp; Work</a></li>
+      <li><a href="banners-windows.html">Banners &amp; Windows</a></li>
+    </ul>
+    <ul>
+      <li>Willamette Valley, Oregon</li>
+      <li><a href="mailto:info@sjccreations.com">info@sjccreations.com</a></li>
+      <li><a href="https://www.instagram.com/s.j.c.creations/">Instagram @s.j.c.creations</a></li>
+    </ul>
+    <small>&copy; 2026 SJC Creations</small>
+  </div>
+</footer>
+<script>
+{const b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});}
+</script>
+</body>
+</html>
