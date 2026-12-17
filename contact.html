@@ -34,7 +34,7 @@
       <p>One form for everything: websites, online learning, banners and windows. Share a little about what you need.</p>
       <p>Prefer email? <a href="mailto:info@sjccreations.com">info@sjccreations.com</a></p>
     </div>
-    <form id="contact" class="card" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form id="contact" class="card" action="https://formspree.io/f/mnpvbjez" method="POST">
       <label for="name">Name</label>
       <input id="name" name="name" autocomplete="name" required>
       <label for="email">Email</label>
@@ -58,7 +58,6 @@
 {const f=document.getElementById('contact'),st=document.getElementById('status'),sel=document.getElementById('topic');
 const t=new URLSearchParams(location.search).get('topic');if(t&&[...sel.options].some(o=>o.value===t))sel.value=t;
 f.addEventListener('submit',async e=>{e.preventDefault();
- if(f.action.includes('YOUR_FORM_ID')){st.textContent='This form is not connected yet. Once Formspree is set up, messages will go to info@sjccreations.com.';return}
  st.textContent='Sending...';
  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
   if(r.ok){f.reset();st.textContent='Thanks! Your message was sent.'}else st.textContent='Something went wrong. Please email info@sjccreations.com.'}
